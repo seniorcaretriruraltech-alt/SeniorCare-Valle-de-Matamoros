@@ -1,0 +1,11 @@
+1 En el panel de administración de un administrador ahora quiero añadir 2 botones uno para filtrar los usuarios y otro para personas de apoyo. Para ello crea una nueva tabla en la base de datos para guardar personas de apoyo, en esta se guardarán el correo, la contraseña y el id del usuario al que se asocia esa persona de apoyo. En la tarjeta de un usuario del panel aparecerá un botón para añadir personas de apoyo. El botón tendrá un formulario en el que habrá que rellenar correo y contraseña y se guardará en la nueva tabla de personas de apoyo de la base de datos y el id del user al que apoyan.
+
+2 En el panel de administración de un administrador quiero que solo me salgan los usuarios creados por ese administrador, para ello en la tabla de users crea una nueva columna que sea el admin id y que al crear un nuevo usuario guarde el admin id de forma que en el panel solo salgan los de ese admin.
+ 
+3 Quiero que en la landing haya otra tarjeta que ponga personas de apoyo que al clicar lleve a un login de personas de apoyo. Deberán introducir correo y contraseña al entrar. Al entrar les saldrá una tarjeta que ponga algo como enviar mensaje al familiar y otra de ver métricas del familiar. Al clicar en enviar mensaje al familiar se permitirá que los usuarios envíen texto, imágenes y vídeos y el usuario los recibirá en una nueva tarjeta de su panel que será Mensajes de personas de apoyo. Para esto guarda en la base de datos en una nueva tabla los mensajes intercambiados y bórralos cuando el usuario anciano los haya visto. Al clicar en ver métricas del familiar se verán las métricas del usuario anciano solo si tiene habilitada la casilla de que permite a familiares ver sus datos.
+
+4 Quiero que en el formulario de Crear Nuevo Usuario de admin pida en un campo un pin de 4 números y lo guarde en una nueva columna de la tabla de users de la base de datos, de esta forma cuando en la landing se pulse usuarios y se clique en uno para acceder al perfil haya que introducir el pin primero para poder entrar.
+
+5 El chatbot del asistente virtual quiero que sea más fluido, es decir que aparte de saber los recordatorios actúe como asistente conversacional y se encargue de entretener y dar conversación al usuario
+
+6 El asistente virtual debe reproducir por altavoz los mensajes, debe salir un icono de altavoz que al pulsar lo reproduzca en alto

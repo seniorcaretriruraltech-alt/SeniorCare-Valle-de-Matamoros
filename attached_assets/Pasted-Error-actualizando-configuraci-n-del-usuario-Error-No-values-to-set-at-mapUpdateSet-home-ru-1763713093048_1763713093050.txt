@@ -1,0 +1,26 @@
+Error actualizando configuración del usuario: Error: No values to set
+    at mapUpdateSet (/home/runner/workspace/node_modules/src/utils.ts:125:9)
+    at PgUpdateBuilder.set (/home/runner/workspace/node_modules/src/pg-core/query-builders/update.ts:96:4)
+    at DbStorage.updateUser (/home/runner/workspace/server/storage.ts:123:8)
+    at <anonymous> (/home/runner/workspace/server/routes.ts:434:34)
+    at Layer.handle [as handle_request] (/home/runner/workspace/node_modules/express/lib/router/layer.js:95:5)
+    at next (/home/runner/workspace/node_modules/express/lib/router/route.js:149:13)
+    at requireUserOwnership (/home/runner/workspace/server/middleware/auth.ts:104:3)
+    at Layer.handle [as handle_request] (/home/runner/workspace/node_modules/express/lib/router/layer.js:95:5)
+    at next (/home/runner/workspace/node_modules/express/lib/router/route.js:149:13)
+    at validateUser (/home/runner/workspace/server/middleware/auth.ts:76:5)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+8:17:38 AM [express] PUT /api/users/CAnXHLY5q5OZZMysDbTzm/settings 500 in 85ms :: {"error":"Error in…
+Error actualizando configuración del usuario: Error: No values to set
+    at mapUpdateSet (/home/runner/workspace/node_modules/src/utils.ts:125:9)
+    at PgUpdateBuilder.set (/home/runner/workspace/node_modules/src/pg-core/query-builders/update.ts:96:4)
+    at DbStorage.updateUser (/home/runner/workspace/server/storage.ts:123:8)
+    at <anonymous> (/home/runner/workspace/server/routes.ts:434:34)
+    at Layer.handle [as handle_request] (/home/runner/workspace/node_modules/express/lib/router/layer.js:95:5)
+    at next (/home/runner/workspace/node_modules/express/lib/router/route.js:149:13)
+    at requireUserOwnership (/home/runner/workspace/server/middleware/auth.ts:104:3)
+    at Layer.handle [as handle_request] (/home/runner/workspace/node_modules/express/lib/router/layer.js:95:5)
+    at next (/home/runner/workspace/node_modules/express/lib/router/route.js:149:13)
+    at validateUser (/home/runner/workspace/server/middleware/auth.ts:76:5)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+8:17:46 AM [express] PUT /api/users/CAnXHLY5q5OZZMysDbTzm/settings 500 in 74ms :: {"error":"Error in…

@@ -1,0 +1,113 @@
+
+> rest-express@1.0.0 dev
+> NODE_ENV=development tsx server/index.ts
+
+🌱 Iniciando sembrado de datos...
+ℹ️ Administrador ya existe
+ℹ️ No se crearán usuarios de ejemplo automáticamente
+🎉 Sembrado de datos completado
+12:42:52 PM [express] serving on port 5000
+Browserslist: browsers data (caniuse-lite) is 11 months old. Please run:
+  npx update-browserslist-db@latest
+  Why you should do it regularly: https://github.com/browserslist/update-db#readme
+
+A PostCSS plugin did not pass the `from` option to `postcss.parse`. This may cause imported assets to be incorrectly transformed. If you've recently added a PostCSS plugin that raised this warning, please contact the package author to fix the issue.
+12:42:59 PM [express] GET /api/users 304 in 197ms :: [{"id":"a814c5d9-496b-4946-be9e-57e63389982b","n…
+12:43:00 PM [express] GET /api/users 304 in 139ms :: [{"id":"a814c5d9-496b-4946-be9e-57e63389982b","n…
+12:43:00 PM [express] GET /api/users/a814c5d9-496b-4946-be9e-57e63389982b/reminders 304 in 94ms :: [{…
+12:43:00 PM [express] GET /api/users/a814c5d9-496b-4946-be9e-57e63389982b/media 304 in 84ms :: [{"id"…
+12:43:00 PM [express] GET /api/users/a814c5d9-496b-4946-be9e-57e63389982b/game-scores 200 in 5ms
+12:44:23 PM [express] POST /api/users/a814c5d9-496b-4946-be9e-57e63389982b/scores 201 in 2830ms :: {"…
+12:44:34 PM [express] POST /api/users/a814c5d9-496b-4946-be9e-57e63389982b/scores 201 in 464ms :: {"i…
+12:44:41 PM [express] POST /api/users/a814c5d9-496b-4946-be9e-57e63389982b/scores 201 in 301ms :: {"i…
+12:45:10 PM [express] GET /api/users/a814c5d9-496b-4946-be9e-57e63389982b/reminders 304 in 364ms :: […
+12:45:10 PM [express] GET /api/users/a814c5d9-496b-4946-be9e-57e63389982b/media 304 in 89ms :: [{"id"…
+12:45:11 PM [express] GET /api/users/a814c5d9-496b-4946-be9e-57e63389982b/game-scores 200 in 6ms
+12:45:12 PM [express] GET /api/users/a814c5d9-496b-4946-be9e-57e63389982b/media 304 in 228ms :: [{"id…
+12:45:13 PM [express] GET /api/users/a814c5d9-496b-4946-be9e-57e63389982b/objects/thumbnails/cfc097e1…
+12:45:24 PM [express] GET /api/users/a814c5d9-496b-4946-be9e-57e63389982b/reminders 304 in 350ms :: […
+12:45:24 PM [express] GET /api/users/a814c5d9-496b-4946-be9e-57e63389982b/media 304 in 91ms :: [{"id"…
+12:45:24 PM [express] GET /api/users/a814c5d9-496b-4946-be9e-57e63389982b/game-scores 200 in 5ms
+12:45:27 PM [express] GET /api/users/a814c5d9-496b-4946-be9e-57e63389982b/metrics 200 in 223ms :: [{"…
+12:45:27 PM [express] GET /api/users/a814c5d9-496b-4946-be9e-57e63389982b/media/stats 304 in 405ms ::…
+12:45:27 PM [express] GET /api/users/a814c5d9-496b-4946-be9e-57e63389982b/reminders/stats 304 in 409m…
+12:46:18 PM [express] GET /api/users/a814c5d9-496b-4946-be9e-57e63389982b/reminders 304 in 324ms :: […
+12:46:18 PM [express] GET /api/users/a814c5d9-496b-4946-be9e-57e63389982b/media 304 in 86ms :: [{"id"…
+12:46:18 PM [express] GET /api/users/a814c5d9-496b-4946-be9e-57e63389982b/game-scores 200 in 7ms
+12:49:01 PM [express] GET /api/users/a814c5d9-496b-4946-be9e-57e63389982b/reminders/stats 304 in 2785…
+12:49:01 PM [express] GET /api/users/a814c5d9-496b-4946-be9e-57e63389982b/metrics 200 in 3413ms :: [{…
+12:49:01 PM [express] GET /api/users/a814c5d9-496b-4946-be9e-57e63389982b/media/stats 304 in 3436ms :…
+12:53:10 PM [express] GET /api/users/a814c5d9-496b-4946-be9e-57e63389982b/reminders 304 in 741ms :: […
+12:53:10 PM [express] GET /api/users/a814c5d9-496b-4946-be9e-57e63389982b/media 304 in 83ms :: [{"id"…
+12:53:11 PM [express] GET /api/users/a814c5d9-496b-4946-be9e-57e63389982b/game-scores 200 in 5ms
+12:53:13 PM [express] GET /api/users/a814c5d9-496b-4946-be9e-57e63389982b 304 in 218ms :: {"id":"a814…
+12:58:50 PM [vite] hmr update /src/components/UserMenu.tsx, /src/index.css?v=3SARp9edL0smVEegmEVyF
+12:58:51 PM [vite] hmr update /src/components/ChatAssistant.tsx, /src/index.css?v=3SARp9edL0smVEegmEVyF
+12:58:51 PM [vite] hmr update /src/components/MetricsView.tsx, /src/index.css?v=3SARp9edL0smVEegmEVyF
+12:58:52 PM [vite] Internal server error: /home/runner/workspace/client/src/components/MetricsView.tsx: Expected corresponding JSX closing tag for <>. (213:8)
+
+  211 |             </p>
+  212 |           </div>
+> 213 |         </div>
+      |         ^
+  214 |
+  215 |         {/* Time Range Selector */}
+  216 |         <div className="flex gap-4">
+  Plugin: vite:react-babel
+  File: /home/runner/workspace/client/src/components/MetricsView.tsx:213:8
+  211|              </p>
+  212|            </div>
+  213|          </div>
+     |          ^
+  214|  
+  215|          {/* Time Range Selector */}
+      at toParseError (/home/runner/workspace/node_modules/@babel/parser/src/parse-error.ts:95:45)
+      at raise (/home/runner/workspace/node_modules/@babel/parser/src/tokenizer/index.ts:1503:19)
+      at jsxParseElementAt (/home/runner/workspace/node_modules/@babel/parser/src/plugins/jsx/index.ts:517:16)
+      at jsxParseElement (/home/runner/workspace/node_modules/@babel/parser/src/plugins/jsx/index.ts:559:19)
+      at parseExprAtom (/home/runner/workspace/node_modules/@babel/parser/src/plugins/jsx/index.ts:573:21)
+      at parseExprSubscripts (/home/runner/workspace/node_modules/@babel/parser/src/parser/expression.ts:734:23)
+      at parseUpdate (/home/runner/workspace/node_modules/@babel/parser/src/parser/expression.ts:713:21)
+      at parseMaybeUnary (/home/runner/workspace/node_modules/@babel/parser/src/parser/expression.ts:675:23)
+      at parseMaybeUnary (/home/runner/workspace/node_modules/@babel/parser/src/plugins/typescript/index.ts:3855:20)
+      at parseMaybeUnaryOrPrivate (/home/runner/workspace/node_modules/@babel/parser/src/parser/expression.ts:409:14)
+      at parseExprOps (/home/runner/workspace/node_modules/@babel/parser/src/parser/expression.ts:421:23)
+      at parseMaybeConditional (/home/runner/workspace/node_modules/@babel/parser/src/parser/expression.ts:376:23)
+      at parseMaybeAssign (/home/runner/workspace/node_modules/@babel/parser/src/parser/expression.ts:301:21)
+      at fn (/home/runner/workspace/node_modules/@babel/parser/src/plugins/typescript/index.ts:3708:23)
+      at tryParse (/home/runner/workspace/node_modules/@babel/parser/src/parser/util.ts:174:20)
+      at parseMaybeAssign (/home/runner/workspace/node_modules/@babel/parser/src/plugins/typescript/index.ts:3707:20)
+      at callback (/home/runner/workspace/node_modules/@babel/parser/src/parser/expression.ts:257:12)
+      at allowInAnd (/home/runner/workspace/node_modules/@babel/parser/src/parser/expression.ts:3192:12)
+      at parseMaybeAssignAllowIn (/home/runner/workspace/node_modules/@babel/parser/src/parser/expression.ts:256:17)
+      at parseMaybeAssignAllowInOrVoidPattern (/home/runner/workspace/node_modules/@babel/parser/src/parser/expression.ts:3306:17)
+      at parseParenAndDistinguishExpression (/home/runner/workspace/node_modules/@babel/parser/src/parser/expression.ts:1813:16)
+      at parseExprAtom (/home/runner/workspace/node_modules/@babel/parser/src/parser/expression.ts:1162:21)
+      at parseExprAtom (/home/runner/workspace/node_modules/@babel/parser/src/plugins/jsx/index.ts:583:22)
+      at parseExprSubscripts (/home/runner/workspace/node_modules/@babel/parser/src/parser/expression.ts:734:23)
+      at parseUpdate (/home/runner/workspace/node_modules/@babel/parser/src/parser/expression.ts:713:21)
+      at parseMaybeUnary (/home/runner/workspace/node_modules/@babel/parser/src/parser/expression.ts:675:23)
+      at parseMaybeUnary (/home/runner/workspace/node_modules/@babel/parser/src/plugins/typescript/index.ts:3855:20)
+      at parseMaybeUnaryOrPrivate (/home/runner/workspace/node_modules/@babel/parser/src/parser/expression.ts:409:14)
+      at parseExprOpBaseRightExpr (/home/runner/workspace/node_modules/@babel/parser/src/parser/expression.ts:589:12)
+      at parseExprOpRightExpr (/home/runner/workspace/node_modules/@babel/parser/src/parser/expression.ts:574:21)
+      at parseExprOp (/home/runner/workspace/node_modules/@babel/parser/src/parser/expression.ts:505:27)
+      at parseExprOp (/home/runner/workspace/node_modules/@babel/parser/src/plugins/typescript/index.ts:2913:20)
+      at parseExprOps (/home/runner/workspace/node_modules/@babel/parser/src/parser/expression.ts:427:17)
+      at parseMaybeConditional (/home/runner/workspace/node_modules/@babel/parser/src/parser/expression.ts:376:23)
+      at parseMaybeAssign (/home/runner/workspace/node_modules/@babel/parser/src/parser/expression.ts:301:21)
+      at parseMaybeAssign (/home/runner/workspace/node_modules/@babel/parser/src/plugins/typescript/index.ts:3727:22)
+      at parseExpressionBase (/home/runner/workspace/node_modules/@babel/parser/src/parser/expression.ts:226:23)
+      at callback (/home/runner/workspace/node_modules/@babel/parser/src/parser/expression.ts:217:39)
+      at allowInAnd (/home/runner/workspace/node_modules/@babel/parser/src/parser/expression.ts:3192:12)
+      at parseExpression (/home/runner/workspace/node_modules/@babel/parser/src/parser/expression.ts:217:17)
+      at jsxParseExpressionContainer (/home/runner/workspace/node_modules/@babel/parser/src/plugins/jsx/index.ts:376:33)
+      at jsxParseElementAt (/home/runner/workspace/node_modules/@babel/parser/src/plugins/jsx/index.ts:500:24)
+      at jsxParseElementAt (/home/runner/workspace/node_modules/@babel/parser/src/plugins/jsx/index.ts:483:34)
+      at jsxParseElement (/home/runner/workspace/node_modules/@babel/parser/src/plugins/jsx/index.ts:559:19)
+      at parseExprAtom (/home/runner/workspace/node_modules/@babel/parser/src/plugins/jsx/index.ts:573:21)
+      at parseExprSubscripts (/home/runner/workspace/node_modules/@babel/parser/src/parser/expression.ts:734:23)
+      at parseUpdate (/home/runner/workspace/node_modules/@babel/parser/src/parser/expression.ts:713:21)
+      at parseMaybeUnary (/home/runner/workspace/node_modules/@babel/parser/src/parser/expression.ts:675:23)
+      at parseMaybeUnary (/home/runner/workspace/node_modules/@babel/parser/src/plugins/typescript/index.ts:3855:20)
+      at parseMaybeUnaryOrPrivate (/home/runner/workspace/node_modules/@babel/parser/src/parser/expression.ts:409:14)

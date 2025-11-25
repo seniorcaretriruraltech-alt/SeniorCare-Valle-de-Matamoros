@@ -1,0 +1,380 @@
+Objetivo: Construir una app web en español, accesible para personas mayores, con Registro/Consentimiento RGPD, Selección de usuario (kiosco), Menú por tarjetas y módulos: Recordatorios, Juegos (Memoria), Mis Recuerdos (Galería), Asistente y Métricas; además de Ajustes/Mi Perfil y Panel Admin.
+Roles y modos de uso
+Roles: admin, usuario mayor, familiar autorizado, personal municipal autorizado (sin subroles).
+
+
+Creación de perfiles: solo por admin municipal o familiar (alta manual).
+
+
+Consentimientos RGPD: 3 casillas (obligatoria: aceptar Privacidad/Términos; opcionales: compartir con familiares; compartir con personal municipal).
+
+
+Bloqueo por versión legal: suave (se pide re-aceptar al entrar; no bloquea toda la app más allá de esa pantalla).
+
+
+Revocación: manual desde Ajustes/Mi Perfil.
+
+
+Modo kiosco (tablets/centros): selección sin contraseña y sin PIN.
+
+
+Modo personal (móvil/PC): login estándar (a criterio del desarrollador).
+
+
+Sesiones: expiran por inactividad en 10–15 min (kiosco y personal).
+
+
+Idioma: español.
+
+
+Accesibilidad: guarda por usuario tamaño de fuente, alto contraste y ayudas (a criterio del desarrollador cómo persistirlo).
+
+
+
+Registro / Bienvenida (consentimiento granular)
+Qué muestra:
+Explicación clara en lenguaje sencillo.
+
+
+3 checkboxes desmarcados salvo el obligatorio al que se obliga marcar para continuar:
+
+
+Acepto Política de Privacidad y Términos (obligatorio).
+
+
+Consiento que familiares autorizados vean mi actividad.
+
+
+Consiento que personal municipal vea mi participación/actividad.
+
+
+Enlaces a los textos legales y resumen de cada consentimiento.
+
+
+Qué hace:
+Al confirmar, registra cada consentimiento (valor, fecha, versión legal, actor que aceptó —usuario o representante—).
+
+
+Si falta el obligatorio, no deja entrar.
+
+
+Si más tarde cambia la versión legal, al entrar muestra re-aceptación (bloqueo suave).
+
+
+
+Selección de Usuario (kiosco)
+Qué muestra:
+Tarjetas grandes con foto y nombre de cada usuario disponible.
+
+
+Botón para volver al área de administración si procede.
+
+
+Qué hace:
+Al tocar una tarjeta, abre Menú de Usuario con sesión activa para ese perfil.
+
+
+Pensado para pantallas táctiles y usuarios asistidos.
+
+
+
+Menú de Usuario (tarjetas principales)
+Cinco tarjetas grandes; cada una muestra micro-estado y entra a su módulo.
+Recordatorios
+
+
+Muestra: “Hoy” y “Próximos” (hora/título/icono), contador “X para hoy”.
+
+
+Hace: entra en la Vista Recordatorios; permite marcar como visto; alta/edición si el familiar o personal municipal lo realizan (usuario no crea).
+
+
+Datos: lee/actualiza eventos del usuario; registra “visto a hh:mm” cuando corresponda.
+
+
+Juegos (Memoria)
+
+
+Muestra: último uso (p.ej., “ayer jugaste 1 vez”).
+
+
+Hace: inicia el juego de Memoria (sin niveles ni barajas personalizadas); al terminar guarda resultados (tiempo, aciertos, intentos).
+
+
+Datos: registra sesiones y resultados; se comparten con familiares/municipal si hay consentimiento activo.
+
+
+Mis Recuerdos (Galería)
+
+
+Muestra: miniaturas recientes (fotos/vídeos/audio).
+
+
+Hace: abre galería y visor táctil (tocar para ampliar, deslizar, zoom); permite reproducir audio/vídeo.
+
+
+Datos: consume colecciones de medios; cada archivo ≤ 50 MB; compartible con familiares solo si hay consentimiento familiar activo.
+
+
+Asistente
+
+
+Muestra: acceso rápido a Texto y Voz (micrófono), indicador de última conversación.
+
+
+Hace: chat con historial (solo 1 mes de retención); voz opcional activable/desactivable en Ajustes; no sugiere crear recordatorios automáticamente.
+
+
+Datos: guarda mensajes y, si hay voz, transcripciones; borra automáticamente mensajes/chat con más de 30 días.
+
+
+Métricas (mi actividad)
+
+
+Muestra: tarjetas con números clave (días activos, recordatorios vistos, partidas jugadas, minutos de uso) y un gráfico simple por día (7/30 días).
+
+
+Hace: solo lectura, con cambio de rango.
+
+
+Datos: lee agregados derivados de uso real (no inventar; si no hay datos, mostrar estados vacíos amables).
+
+
+
+Vista Recordatorios (agenda)
+Qué muestra:
+Agenda Hoy / Próximos con diseño de alto contraste, fichas con hora, título, breve descripción y etiqueta (“Salud”, “Actividad”, etc.).
+
+
+Qué hace:
+Marcar visto/realizado.
+
+
+Crear/editar (actor permitido: familiar o personal municipal; sin jerarquía entre ellos).
+
+
+Notificaciones: solo dentro de la app (sin email/SMS/push externos).
+
+
+Datos:
+Lee y actualiza eventos; puede registrar “visto a hh:mm” y quién creó/ editó.
+
+
+
+Vista Juegos (Memoria)
+Qué muestra:
+Tablero de parejas con imágenes neutras (sin niveles/dificultad).
+
+
+Contadores de aciertos y tiempo.
+
+
+Qué hace:
+Inicia partida, mide tiempo e intentos; al finalizar guarda resultados.
+
+
+Opción de Repetir.
+
+
+Datos:
+Registra cada sesión y resultado; compartibles con familiares/municipal si hay consentimiento familiar/municipal activo.
+
+
+
+Vista Mis Recuerdos (Galería + Visor)
+Qué muestra:
+Cuadrícula de medios (foto/vídeo/audio) y visor a pantalla completa.
+
+
+Controles de reproducción para vídeo/audio.
+
+
+Qué hace:
+Abrir, ampliar, reproducir; opcional marcar “favorito” o “me hace bien”.
+
+
+Si no hay consentimiento familiar activo, la galería no es visible para familiares.
+
+
+Datos:
+Carga medios por usuario; tamaño ≤ 50 MB por archivo; descarga local a criterio del desarrollador (puede omitirse por privacidad).
+
+
+
+Vista Asistente (texto/voz)
+Qué muestra:
+Historial de burbujas recientes (últimos 30 días), campo de texto y botón de micrófono.
+
+
+Qué hace:
+Enviar/recibir mensajes; voz opcional con STT/TTS activable/desactivable en Ajustes.
+
+
+No crea recordatorios automáticamente ni sugiere hacerlo.
+
+
+Datos:
+Guarda mensajes/transcripciones hasta 30 días; luego se eliminan.
+
+
+Si se muestra “estado de ánimo”, debe existir permiso explícito; en ese caso puede registrarse que se mostró/indicó.
+
+
+
+Vista Métricas (usuario)
+Qué muestra:
+Contadores simples y un gráfico por días (7/30).
+
+
+Sin comparativas con otros usuarios ni rankings.
+
+
+Qué hace:
+Solo lectura; permite cambiar el rango.
+
+
+Datos:
+Lee agregados de uso por usuario (sesiones, minutos, recordatorios vistos, partidas, interacciones de chat).
+
+
+
+Ajustes / Mi Perfil
+Qué muestra:
+Gestión de permisos (consentimientos actuales) con interruptores para activar/desactivar familiares y municipal.
+
+
+Accesibilidad (tamaño de fuente, alto contraste, voz del Asistente on/off).
+
+
+Enlaces persistentes a Política de Privacidad y Términos.
+
+
+Exportar mis datos y Solicitar borrado (flujo básico).
+
+
+Qué hace:
+Cambios en consentimientos aplican al instante (lo que familiares/municipal ven).
+
+
+La aceptación por representante es válida (se registrará como tal).
+
+
+Exportar/borrar lanza procesos (estado visible para el usuario).
+
+
+Datos:
+Registra cada cambio (quién/qué/cuándo) y conserva un log de auditoría visible para admin.
+
+
+
+Panel Admin
+Qué muestra:
+Lista de usuarios con búsqueda, último acceso, estado de consentimiento, si hay nueva versión legal pendiente.
+
+
+Detalle por usuario con pestañas: Datos básicos, Recordatorios, Juegos, Recuerdos, Accesos (familiares/municipal), Métricas, Auditoría.
+
+
+Qué hace:
+Crear/editar usuarios; subir foto; ajustar accesibilidad.
+
+
+Cargar contenidos: recordatorios (alta/edición), juegos (contenido neutro por defecto), galería (fotos/vídeos/audio ≤ 50 MB).
+
+
+Configurar accesos de familiares/municipal (alta manual).
+
+
+No puede “resetear” consentimientos para forzar re-aceptar (solo gestiona contenidos/usuarios).
+
+
+Exportar métricas por usuario en CSV y filtrar por fecha (para análisis administrativo).
+
+
+Datos:
+Mantiene auditoría visible (quién cambió qué y cuándo).
+
+
+Respeta consentimientos: si se revoca, deja de exponer datos inmediatamente.
+
+
+
+Textos Legales (enlaces persistentes)
+Qué muestra/hace:
+Acceso a Política de Privacidad y Términos desde cualquier punto (footer o Ajustes).
+
+
+Si hay nueva versión, aviso y aceptación suave al entrar.
+
+
+Versionado y fecha de entrada en vigor (cómo almacenarlo: libre).
+
+
+
+Privacidad, retención y notificaciones
+Familiares ven todo si el usuario lo consiente (no se trocea por categorías).
+
+
+Personal municipal ve participación/actividad si hay consentimiento.
+
+
+Asistente: mensajes y transcripciones se borran pasado 30 días; historial máximo visible 1 mes.
+
+
+Notificaciones solo dentro de la app (sin email/SMS/push externos).
+
+
+Estados de ánimo u otros datos sensibles solo se registran si el usuario dio permiso explícito (y deben poder revocarse).
+
+
+
+Integración con backend (libre de esquema)
+Cada vista lee/escribe lo suyo (recordatorios, sesiones de juego, medios, mensajes, consentimientos, accesos, métricas).
+
+
+El desarrollador decide: endpoints, nombres, persistencia (SQL/NoSQL/archivos), almacenamiento de medios, etc.
+
+
+Debe existir un mecanismo de agregación para Métricas (contadores por día/usuario basados en eventos reales).
+
+
+Seguridad básica: sesiones con expiración 10–15 min, control de acceso por rol y por consentimientos vigentes.
+
+
+
+Criterios de validación
+Registro con 3 checkboxes (1 obligatoria + 2 opcionales), versión legal registrada, bloqueo suave si cambia versión.
+
+
+Selección de usuario tipo kiosco sin PIN; entra al Menú con sesión activa.
+
+
+Menú con 5 tarjetas operativas y estados vacíos amables.
+
+
+Recordatorios: ver hoy/próximos, marcar visto; crear/editar solo familiar o personal municipal.
+
+
+Juegos (Memoria): mínimo funcional; guarda resultados y los comparte con familiares/municipal si hay consentimiento.
+
+
+Galería: fotos/vídeos/audio (≤ 50 MB), visor táctil; visible a familiares solo con consentimiento activo.
+
+
+Asistente: texto y voz opcional (toggle); retención 30 días y borrado posterior; no crea recordatorios.
+
+
+Métricas usuario: contadores + gráfico por días; admin con filtros por fecha y export CSV por usuario.
+
+
+Ajustes: gestión de permisos en tiempo real; accesibilidad guardada; enlaces a Privacidad/Términos; exportar/borrado.
+
+
+Auditoría visible en admin (quién/qué/cuándo).
+
+
+Sesiones expiran a los 10–15 min de inactividad.
+
+
+Notificaciones solo in-app.
+
